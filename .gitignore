@@ -1,0 +1,14 @@
+# Supports de cours : jamais commités
+*.pdf
+dvc-mlflow-relier-traces.png
+model-registery-poser-alias.png
+
+# Données : suivies par DVC, pas par Git
+data/**/*.csv
+
+# Environnement et fichiers système
+.venv/
+__pycache__/
+.env
+kaggle.json
+.DS_Store
