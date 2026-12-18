@@ -2,8 +2,6 @@
 
 Dépôt : https://github.com/luacsoulet/tiktok-shop-pred
 
-Les parties marquées **Proposition** sont à valider par le groupe.
-
 ## 1. Objectif métier
 
 **Proposition :** prédire, avant publication, si une vidéo TikTok Shop va devenir virale,
@@ -74,18 +72,18 @@ vidéos les plus prometteuses.
 
 Membres : Owen Dias, Romain Bories, Lucas Magalhaes.
 
-| Brique | Responsable | Point de contact |
-|---|---|---|
-| Données et DVC | à définir | à définir |
-| Entraînement, MLflow et registre | à définir | à définir |
-| Service FastAPI, Docker et déploiement | à définir | à définir |
-| Drift, monitoring (Prometheus, Grafana) et alertes | à définir | à définir |
+| Brique                                             | Responsable | Point de contact |
+| -------------------------------------------------- | ----------- | ---------------- |
+| Données et DVC                                     | à définir   | à définir        |
+| Entraînement, MLflow et registre                   | à définir   | à définir        |
+| Service FastAPI, Docker et déploiement             | à définir   | à définir        |
+| Drift, monitoring (Prometheus, Grafana) et alertes | à définir   | à définir        |
 
 ## 6. Risques identifiés
 
-| Risque | Mitigation prévue |
-|---|---|
-| Fuite de données par une colonne connue après publication | Liste explicite des variables autorisées dans la configuration, et test qui échoue si une colonne interdite entre dans le modèle |
-| Données synthétiques sans dérive réelle (taux de viralité stable de 12 à 13 % chaque mois) | Simuler la dérive pour le monitoring (part de créateurs Mega, scores de hook, prix), avec des scénarios documentés |
-| Fichier de 213 Mo, trop lourd pour Git | DVC avec un remote partagé par les trois membres, et téléchargement Kaggle documenté en secours |
-| Pipeline qui ne marche que sur une machine | Environnement figé (`requirements.txt`, Docker) et test de reproduction sur la machine d’un autre membre |
+| Risque                                                                                     | Mitigation prévue                                                                                                                |
+| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| Fuite de données par une colonne connue après publication                                  | Liste explicite des variables autorisées dans la configuration, et test qui échoue si une colonne interdite entre dans le modèle |
+| Données synthétiques sans dérive réelle (taux de viralité stable de 12 à 13 % chaque mois) | Simuler la dérive pour le monitoring (part de créateurs Mega, scores de hook, prix), avec des scénarios documentés               |
+| Fichier de 213 Mo, trop lourd pour Git                                                     | DVC avec un remote partagé par les trois membres, et téléchargement Kaggle documenté en secours                                  |
+| Pipeline qui ne marche que sur une machine                                                 | Environnement figé (`requirements.txt`, Docker) et test de reproduction sur la machine d’un autre membre                         |
